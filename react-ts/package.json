@@ -32,7 +32,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
     "@unocss/reset": "^66.13.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "rimraf": "^6.1.4",
     "typescript": "^7.0.2",
     "unocss": "^66.13.0",
